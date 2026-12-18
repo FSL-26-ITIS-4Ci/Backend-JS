@@ -909,5 +909,27 @@
   "anno": "2026",
   "imgPath": "img/gta6.jpeg",
   "crossPlay": false
+},
+{
+  "nome": "FC27",
+  "tag": [
+    "Co-op",
+    "Football",
+    "Multiplayer",
+    "Sports"
+  ],
+  "prezzo": "80",
+  "studio": "EAsports",
+  "desc": "EA SPORTS FC™ 27 è il videogioco di simulazione calcistica sviluppato da Electronic Arts, che punta su un gameplay più manuale e sull'introduzione di un hub sociale a mondo aperto",
+  "piattaforme": [
+    "Pc",
+    "Playstation",
+    "Switch",
+    "Xbox"
+  ],
+  "pegi": "3",
+  "anno": "2026",
+  "imgPath": "img/fc27.jpeg",
+  "crossPlay": false
 }
 ]
