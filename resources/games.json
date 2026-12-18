@@ -931,5 +931,26 @@
   "anno": "2026",
   "imgPath": "img/fc27.jpeg",
   "crossPlay": false
+},
+{
+  "nome": "FORZA HORIZON 6",
+  "tag": [
+    "Multiplayer",
+    "Open-world",
+    "Simulation",
+    "Story-driven"
+  ],
+  "prezzo": "79.99",
+  "studio": "PLAYGROUND GAMES",
+  "desc": "Immergiti negli splendidi panorami del Giappone alla guida di più di 550 auto reali, e diventa una leggenda delle corse partecipando al Festival Horizon. Inizia il tuo viaggio come turista, assaporando la cultura giapponese al ritmo di brani musicali di successo. Costruisci una tenuta nella valle, acquista dimore prestigiose e sfoggia la tua collezione di auto in garage personalizzabili nel minimo dettaglio. Guida insieme ai tuoi amici prendendo parte a raduni in tutto il Giappone, scatena la tua immaginazione nell'EventLab o lavora a progetti condivisi nel CoLab Horizon.",
+  "piattaforme": [
+    "Pc",
+    "Playstation",
+    "Xbox"
+  ],
+  "pegi": "3",
+  "anno": "2027",
+  "imgPath": "img/forza6.jpeg",
+  "crossPlay": false
 }
 ]
