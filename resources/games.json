@@ -887,5 +887,27 @@
     "anno": "2011",
     "imgPath": "img/PORTAL2.jpeg",
     "crossPlay": false
-  }
+  },
+  {
+  "nome": "GRAND THEFT AUTO VI",
+  "tag": [
+    "Action",
+    "Adventure",
+    "Exploration",
+    "Open-world",
+    "Replayability",
+    "Story-driven"
+  ],
+  "prezzo": "79.99",
+  "studio": "ROCKSTAR GAME",
+  "desc": "Grand Theft Auto VI (GTA VI) è l'ottavo gioco principale della serie, il tanto atteso capitolo dopo GTA V, rilasciato nel 2013. È anche il sedicesimo gioco della serie generale che celebra il crimine, da cui il gioco prende il nome.",
+  "piattaforme": [
+    "Playstation",
+    "Xbox"
+  ],
+  "pegi": "18",
+  "anno": "2026",
+  "imgPath": "img/gta6.jpeg",
+  "crossPlay": false
+}
 ]
